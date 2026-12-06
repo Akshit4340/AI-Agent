@@ -1,0 +1,62 @@
+1. PURPOSE & BLAMELESS CULTURE
+A Root Cause Analysis (RCA) / Post-Mortem is conducted after significant production 
+incidents to understand systemic vulnerabilities and prevent recurrence. 
+NovaTech strictly practices a BLAMELESS RCA CULTURE. We assume every engineer 
+involved acted with the best intentions using the information available at the 
+time. The focus is on fixing flawed processes, tooling, and architecture—never 
+on punishing individuals.
+
+2. INCIDENT SEVERITY MATRIX & RCA TRIGGERS
+SEV-1 (Critical): Complete platform outage, security breach, or data loss 
+  affecting >20% of customers.
+  - Mandatory RCA: Draft within 24 hours; Review meeting within 48 hours.
+SEV-2 (Major): Core feature degradation or partial outage with no immediate 
+  workaround affecting >5% of customers
+  - Mandatory RCA: Draft within 72 hours; Review meeting within 5 business days.
+SEV-3 (Minor): Isolated bug or non-critical service lag with a workaround.
+  - RCA Optional (at Engineering Manager's discretion).
+
+3. THE 5-STEP RCA WORKFLOW
+STEP 1: Mitigation & Stabilization
+  Resolve the immediate customer impact via rollback, hotfix, or failover before 
+  beginning deep forensic analysis.
+STEP 2: Data Collection
+  Preserve Datadog logs, Prometheus metrics, deployment histories, and the 
+  incident Slack channel transcript (`#inc-YYYY-MM-DD-description`).
+STEP 3: Drafting the RCA Document
+  The Incident Commander (IC) and primary on-call engineer author the RCA using 
+  the standard template (see Section 4).
+STEP 4: "5 Whys" Investigation
+  Trace the symptom back to its underlying technical and organizational root 
+  causes by iteratively asking "Why?" until systemic gaps are uncovered.
+STEP 5: Post-Mortem Review & Jira Ticket Creation
+  Host a 45-minute review with engineering stakeholders. Convert all agreed-upon 
+  remediation tasks into prioritized Jira tickets with assigned owners and SLAs.
+
+4. STANDARD RCA TEMPLATE (EXAMPLE RECORD)
+* Incident ID: INC-2026-089 (SEV-1)
+* Date/Time: February 14, 2026 | 14:12 UTC - 14:58 UTC (Duration: 46 mins)
+* Incident Commander: Alex Rivera (Staff SRE)
+* Executive Summary: 
+  Checkout API experienced a 94% error rate (HTTP 503) for 46 minutes due to 
+  database connection pool exhaustion following a routine microservice deployment.
+* Timeline of Events (UTC):
+  - 14:05: v2.14.0 of `payment-service` deployed to production.
+  - 14:12: PagerDuty alert fires for high HTTP 5xx rate on API Gateway.
+  - 14:18: On-call engineer identifies RDS PostgreSQL CPU at 100% and maxed connections.
+  - 14:32: Decision made to roll back `payment-service` to v2.13.9.
+  - 14:45: Rollback completed; stale DB connections manually terminated.
+  - 14:58: Traffic and error rates return to normal baseline.
+* The 5 Whys Analysis:
+  1. Why did Checkout fail? -> API Gateway timed out waiting for `payment-service`.
+  2. Why did `payment-service` stall? -> It could not acquire a DB connection.
+  3. Why were connections exhausted? -> New code opened a new connection per 
+     request instead of reusing the connection pool.
+  4. Why wasn't this caught in Staging? -> Staging load tests run at 50 RPS, 
+     which was below the connection limit threshold (500 connections).
+  5. Why didn't Canary deployment halt automatically? -> Automated canary 
+     rollback only monitored CPU/Memory, not DB connection count metrics.
+* Corrective Action Items:
+  - [JIRA-4401] Fix connection pool instantiation bug in v2.14.1 (Owner: J. Doe | Due: Done).
+  - [JIRA-4402] Add PgBouncer connection pooling layer in front of RDS (Owner: SRE | Due: 2 weeks).
+  - [JIRA-4403] Update Canary analysis metric suite to include DB saturation (Owner: Platform | Due: 1 month).

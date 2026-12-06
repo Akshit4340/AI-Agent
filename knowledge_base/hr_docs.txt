@@ -1,0 +1,51 @@
+1. OVERVIEW & CODE OF CONDUCT
+NovaTech Solutions is committed to fostering an environment of mutual respect, 
+integrity, and psychological safety. All employees, contractors, and executives 
+are expected to uphold our professional standards during working hours and when 
+representing the company externally.
+* Core Values: Innovation, Collaboration, Continuous Learning, Integrity.
+* Anti-Harassment: Zero tolerance for discrimination, bullying, or harassment 
+  of any kind based on protected characteristics.
+* Confidentiality: Employees must safeguard company intellectual property (IP), 
+  trade secrets, and client data under their signed Non-Disclosure Agreement (NDA).
+
+2. WORKING HOURS & FLEXIBLE WORK MODEL
+* Standard Workweek: 40 hours per week (Monday through Friday).
+* Core Collaboration Hours: 10:00 AM to 3:00 PM (Local Time Zone). Employees 
+  are expected to be reachable via Slack and available for synchronous meetings 
+  during these hours.
+* Hybrid/Remote Policy:
+  - Hybrid Employees: Expected in the designated regional office at least 2 days 
+    per week (typically Tuesday and Thursday).
+  - Remote Employees: Must maintain a secure, high-speed internet connection 
+    and a dedicated workspace. Working from an international location requires 
+    prior tax/legal approval from HR at least 30 days in advance.
+
+3. ONBOARDING & PROBATIONARY PERIOD
+* Probation Duration: All new full-time hires undergo a 90-day introductory 
+  probationary period.
+* 30-60-90 Day Check-ins: Managers conduct structured milestone reviews at 30, 
+  60, and 90 days to evaluate role adaptation, cultural fit, and initial KPIs.
+* Completion: Upon successful completion of the 90-day period, the employee's 
+  status is formally confirmed in the HRIS (Workday).
+
+4. PERFORMANCE MANAGEMENT & CAREER GROWTH
+* Bi-Annual Reviews: Formal 360-degree performance reviews occur in June (Mid-Year) 
+  and December (Annual).
+* Continuous Feedback: Managers and direct reports must hold weekly or bi-weekly 
+  1-on-1 meetings to discuss progress, roadblocks, and career development.
+* Learning & Development (L&D) Stipend: Every full-time employee receives an 
+  annual allowance of $1,500 USD for approved courses, certifications, books, 
+  and industry conferences.
+
+5. DISCIPLINARY ACTION & SEPARATION
+* Progressive Discipline: Performance or conduct issues are addressed via:
+  1. Verbal Coaching
+  2. Written Warning
+  3. Performance Improvement Plan (PIP) - 30 to 60 days
+  4. Termination of Employment
+* Resignation & Notice Period: Employees voluntarily resigning are requested to 
+  provide a minimum of 2 weeks' written notice (4 weeks for Director level and 
+  above) to ensure smooth handover of responsibilities.
+* Exit Process: Includes an HR Exit Interview, revocation of system access on 
+  the final day, and prepaid return shipping for company hardware.

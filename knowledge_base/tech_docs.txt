@@ -1,0 +1,49 @@
+1. SYSTEM ARCHITECTURE & TECH STACK OVERVIEW-
+NovaTech Solutions operates a cloud-native, microservices-based SaaS platform 
+hosted on Amazon Web Services (AWS) across multi-AZ regions (`us-east-1` and `eu-central-1`).
+* Frontend: React 19, TypeScript, Tailwind CSS, Next.js (App Router).
+* Backend Services: Go (high-throughput core services), Node.js/TypeScript 
+  (BFF & GraphQL API layers), Python 3.12 (Data Science & ML pipelines).
+* Databases & Storage: Amazon RDS (PostgreSQL 16), Redis Cluster (Caching & 
+  Session state), Apache Kafka (Event streaming), AWS S3 (Object storage).
+* Infrastructure & Orchestration: Kubernetes (AWS EKS), Terraform (IaC), Docker, 
+  Cloudflare (CDN & WAF).
+* Observability: Datadog (APM & Logs), Prometheus + Grafana, Sentry (Error tracking).
+
+2. DEVELOPMENT WORKFLOW & GIT STRATEGY
+* Trunk-Based Development: All repositories use `main` as the single source of 
+  truth. Long-lived feature branches are prohibited; incomplete features must 
+  be hidden behind LaunchDarkly feature flags.
+* Branch Naming Convention:
+  - `feat/JIRA-123-short-description`
+  - `fix/JIRA-456-short-description`
+  - `chore/JIRA-789-short-description`
+* Pull Request (PR) Standards:
+  - PRs should ideally not exceed 400 lines of changed code.
+  - Requires at least 2 approving reviews (including 1 CODEOWNER).
+  - All automated checks (Linter, Unit Tests, Snyk Security Scan) must pass.
+  - Commits must follow the Conventional Commits specification before squash-merging.
+
+3. CI/CD & DEPLOYMENT PIPELINE
+* Continuous Integration (GitHub Actions):
+  Triggered on every PR push. Runs ESLint/GolangCI-Lint, executes unit & 
+  integration test suites (minimum 80% code coverage required), and builds 
+  immutable Docker images tagged with the Git SHA.
+* Continuous Deployment (ArgoCD):
+  - Staging: Automatically deployed upon merge to `main`. Automated end-to-end 
+    (Playwright) tests run post-deployment.
+  - Production: Promoted via ArgoCD Rollouts using a Canary strategy (10% -> 
+    25% -> 50% -> 100% over 30 minutes).
+  - Deployment Window: Monday - Thursday, 09:00 to 16:00 UTC. Friday deployments 
+    require VP of Engineering sign-off.
+
+4. SECURITY & API DESIGN STANDARDS
+* Authentication & Authorization: OAuth 2.0 / OIDC via Auth0. Internal service-to-service 
+  communication uses mutual TLS (mTLS) via Istio Service Mesh.
+* Secrets Management: Zero secrets in code or `.env` files. All API keys and 
+  credentials must be injected dynamically at runtime via AWS Secrets Manager.
+* API Versioning & Contracts:
+  - External REST APIs must be URI-versioned (`/api/v1/resource`) and documented 
+    using OpenAPI 3.1 (Swagger) specifications.
+  - All endpoints must implement strict rate-limiting, input validation (Zod/Pydantic), 
+    and idempotency keys for state-mutating `POST`/`PATCH` requests.

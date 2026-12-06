@@ -1,0 +1,45 @@
+1. OVERVIEW & PHILOSOPHY
+NovaTech Solutions recognizes that rest, recovery, and personal time are vital 
+for sustained high performance and employee well-being. This document outlines 
+the types of paid and unpaid time off available to all regular full-time 
+employees.
+
+2. LEAVE CATEGORIES & ENTITLEMENT
+A. PAID TIME OFF (PTO / VACATION)
+* Accrual Rate: 20 days per calendar year (accrued at 1.66 days per month).
+* Minimum Usage: Employees are strongly encouraged to take at least 10 days of 
+  PTO annually to prevent burnout.
+* Carryover Limit: Up to 5 unused PTO days may be carried over into the next 
+  calendar year; carried-over days must be used by March 31st.
+B. SICK & MENTAL HEALTH LEAVE
+* Allocation: 10 days per calendar year (front-loaded on January 1st).
+* Usage: May be used for physical illness, medical/dental appointments, mental 
+  health recovery days, or caring for an immediate family member who is ill.
+* Documentation: A medical certificate from a licensed practitioner is required 
+  only if sick leave exceeds 3 consecutive business days.
+C. PUBLIC & FLOATING HOLIDAYS
+* Company Holidays: NovaTech observes 10 standard national/bank holidays per 
+  year based on the employee's country of residence.
+* Floating Holidays: 2 flexible days per year that employees can use for 
+  cultural, religious, or personal observances of their choice.
+D. PARENTAL LEAVE
+* Primary & Secondary Caregivers: Eligible employees (minimum 6 months tenure) 
+  receive 16 weeks of 100% paid Parental Leave for the birth, adoption, or 
+  foster placement of a child.
+* Flexibility: May be taken continuously or broken into blocks within the first 
+  12 months of the child's arrival.
+E. BEREAVEMENT & COMPASSIONATE LEAVE
+* Immediate Family: Up to 5 days of paid leave in the event of the loss of a 
+  spouse, partner, child, parent, or sibling.
+* Extended Family: Up to 2 days of paid leave for extended relatives.
+
+3. REQUEST & APPROVAL WORKFLOW
+* Submission Tool: All leave requests must be submitted via the Workday HR portal.
+* Notice Requirements:
+  - Short PTO (1-2 days): Minimum 48 hours advance notice.
+  - Extended PTO (3+ days): Minimum 2 weeks advance notice.
+  - Peak Blackout Periods: Department heads may restrict non-emergency PTO 
+    during critical product launches or fiscal year-end closing.
+* Coverage Protocol: Before going on leave for 3+ days, employees must update 
+  their Slack status, configure an Out-of-Office (OOO) email auto-responder, 
+  and designate a backup point-of-contact for urgent tasks.

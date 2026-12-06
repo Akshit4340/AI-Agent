@@ -1,0 +1,83 @@
+1. OVERVIEW & OBJECTIVE
+At NovaTech Solutions, our hiring process is designed to be fair, transparent, 
+structured, and candidate-centric. Our objective is to identify and onboard 
+talented individuals who not only possess the technical skills required for the 
+role but also align with our core values of innovation, collaboration, and 
+continuous learning. 
+Average Time-to-Hire Target: 21 - 28 Business Days
+
+2. STAGE-BY-STAGE HIRING WORKFLOW
+STAGE 1: REQUISITION & JOB POSTING (Days 1-3)
+* Role Alignment: The Hiring Manager (HM) and assigned Technical Recruiter meet 
+  for an intake session to define the role requirements, key performance 
+  indicators (KPIs), compensation band, and interview panel.
+* Job Description (JD): The Recruiter drafts an inclusive, bias-free JD highlighting 
+  "Must-Have" vs. "Nice-to-Have" skills.
+* Sourcing: The job is posted on the NovaTech Careers page, internal job board, 
+  and external platforms (LinkedIn, relevant niche boards).
+STAGE 2: APPLICATION REVIEW & SCREENING (Days 4-7)
+* Resume Review: The Talent Acquisition team screens incoming applications 
+  against the core qualifications defined in the intake session.
+* Portfolio/Code Check (if applicable): For engineering and design roles, 
+  GitHub profiles or design portfolios are briefly reviewed.
+* Outcome: Shortlisted candidates receive an automated calendar invite link for 
+  an initial call. Non-selected candidates receive a polite rejection email.
+STAGE 3: INITIAL RECRUITER SCREEN (Days 8-10)
+* Format: 30-minute phone or video call with the Recruiter.
+* Focus Areas:
+  - High-level overview of career background and motivation for applying.
+  - Alignment with NovaTech’s work model (remote/hybrid expectations).
+  - Verification of logistics: Notice period, work authorization, and salary 
+    expectations.
+  - Answering initial candidate questions about the company and role.
+STAGE 4: SKILLS ASSESSMENT / TECHNICAL SCREEN (Days 11-15)
+Depending on the department, candidates complete ONE of the following:
+* Option A (Take-Home Assignment): A practical, real-world task designed to 
+  take no more than 2-3 hours. Candidates are given 5 days to submit.
+* Option B (Live Technical Screen): A 45-minute video interview with a Senior 
+  Team Member involving live problem-solving, pair programming, or a case study 
+  walkthrough.
+STAGE 5: ON-SITE / FINAL PANEL INTERVIEWS (Days 16-20)
+Candidates who pass the assessment move to the final loop, typically conducted 
+virtually over Zoom (or in-person if preferred) across 1 or 2 days:
+* Round 1: Deep-Dive Domain Interview (60 mins)
+  - Led by two peers/team members. Focuses on past projects, architectural 
+    decisions, role-specific expertise, and problem-solving methodologies.
+* Round 2: Cross-Functional & Collaboration Interview (45 mins)
+  - Led by a stakeholder from a partner team (e.g., a Product Manager interviewing 
+    an Engineer). Focuses on communication, conflict resolution, and teamwork.
+* Round 3: Leadership & Values Alignment (45 mins)
+  - Led by the Hiring Manager or Department Head. Focuses on career trajectory, 
+    adaptability, ownership, and alignment with NovaTech’s culture.
+STAGE 6: DEBRIEF & REFERENCE CHECKS (Days 21-23)
+* Interviewer Scorecards: All interviewers must submit their independent feedback 
+  and rubric scores in the Applicant Tracking System (ATS) within 24 hours of 
+  the interview before seeing others' notes.
+* Hiring Committee Calibration: The Recruiter leads a 30-minute debrief with the 
+  interview panel to make a final "Hire" or "No Hire" decision.
+* Reference & Background Checks: Upon a "Hire" consensus, HR initiates standard 
+  background verification and contacts 2 professional references provided by 
+  the candidate.
+STAGE 7: OFFER & ONBOARDING (Days 24-28)
+* Verbal Offer: The Recruiter and Hiring Manager call the candidate to extend a 
+  congratulatory verbal offer and walk through the compensation package (base 
+  salary, bonus, equity, and benefits).
+* Written Offer: Once terms are agreed upon, the formal offer letter is sent 
+  via DocuSign. Candidates have 5 business days to sign.
+* Pre-Boarding: Upon signing, the IT and People Operations teams are triggered 
+  to ship equipment, set up accounts, and schedule Day 1 Orientation.
+
+3. CANDIDATE EXPERIENCE SLA (SERVICE LEVEL AGREEMENTS)
+* Response Time: Every candidate who interviews with a human at NovaTech will 
+  receive a status update within 3 business days of their interview.
+* Feedback Policy: Candidates who reach Stage 4 or Stage 5 and are not selected 
+  are eligible to request constructive feedback summary from their Recruiter.
+* Respect for Time: Take-home assignments must never exceed 3 hours of effort 
+  and will never be used for actual company production work.
+
+4. EQUAL OPPORTUNITY STATEMENT
+NovaTech Solutions is an Equal Opportunity Employer. We celebrate diversity and 
+are committed to creating an inclusive environment for all employees. All 
+employment decisions are based on business needs, job requirements, and 
+individual qualifications, without regard to race, color, religion, sex, sexual 
+orientation, gender identity, national origin, veteran, or disability status.
